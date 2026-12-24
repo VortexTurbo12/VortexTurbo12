@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi everyone, I'm VortexTurbo12 ⌨️
 
-<!--
-**VortexTurbo12/VortexTurbo12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist. Curious developer, occasional writer.
 
-Here are some ideas to get you started:
+**Who am I:** Data scientist · Python & pandas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I'm into:** testing, web performance and clean code
+
+**Tech I use:** C++, Go, Python & Django, OCaml, TypeScript & React, Swift & iOS
+
+**Currently:** Building a bot for personal use; Learning OCaml and C++; Exploring type systems.
+
+**Away from the keyboard:** Big on coffee. A firm believer in good documentation.
